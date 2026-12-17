@@ -71,7 +71,6 @@
 # age = 13
 # print(f"My name is {name}")
 
-# Condition
 # Represent conditional statements with If, Elif and Else
 
 # Name = "Chisom"
